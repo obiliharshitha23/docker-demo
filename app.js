@@ -6,7 +6,7 @@ const port = 3000;
 const server = http.createServer((req, res) => {
   res.statusCode = 200;
   res.setHeader('Content-Type', 'text/plain');
-  res.end('Hello from Node.js container!\n');
+  res.end('Hello and welcome to devops  from Node.js container!\n');
 });
 
 server.listen(port, hostname, () => {
